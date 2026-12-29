@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h1>Поиск: «{{ query }}»</h1>{% for post in posts %}<article><h2><a href="/posts/{{ post.id }}">{{ post.title }}</a></h2><p>{{ post.content[:50] }}{% if post.content|length > 50 %}…{% endif %}</p><p>Автор: {{ post.author }}</p></article>{% else %}<p>Совпадений нет.</p>{% endfor %}{% endblock %}

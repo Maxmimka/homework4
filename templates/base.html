@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Учебный блог{% endblock %}</title><link rel="stylesheet" href="{{ url_for('static', path='styles.css') }}"></head>
+<body><header><nav><a href="/">Лента</a><form action="/search" method="get"><input name="s" placeholder="Поиск" required><button>Найти</button></form></nav></header>
+<main>{% block content %}{% endblock %}</main><footer>Учебная социальная сеть</footer></body></html>
